@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Аня — Reels</title>
+
+    <style>
+        /* --- ОБЩИЕ НАСТРОЙКИ --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0d0d0d;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+
+        /* --- ШАПКА --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background-color: #1a1a1a;
+            border-bottom: 2px solid #ff6b6b;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff6b6b;
+        }
+
+        nav a {
+            color: #f0f0f0;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff6b6b;
+        }
+
+        /* --- ВИДЕО-СЕТКА --- */
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px 60px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .video-item {
+            background-color: #1a1a1a;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #333;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .video-item:hover {
+            transform: translateY(-8px);
+            border-color: #ff6b6b;
+        }
+
+        .video-item video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .video-item .video-info {
+            padding: 15px;
+        }
+
+        .video-item .video-info h3 {
+            color: #ff6b6b;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .video-item .video-info p {
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        /* --- ЗАГОЛОВОК СТРАНИЦЫ --- */
+        .page-title {
+            text-align: center;
+            padding: 40px 20px 10px;
+        }
+
+        .page-title h1 {
+            font-size: 42px;
+            color: #ff6b6b;
+        }
+
+        .page-title p {
+            color: #aaa;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        /* --- КНОПКА НАЗАД --- */
+        .back-link {
+            display: inline-block;
+            margin: 20px 60px;
+            color: #ff6b6b;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        .back-link:hover {
+            color: #fff;
+        }
+
+        /* --- ПОДВАЛ --- */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #1a1a1a;
+            color: #666;
+            border-top: 1px solid #333;
+            margin-top: 40px;
+        }
+
+        /* --- АДАПТИВ --- */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                padding: 15px 20px;
+            }
+            nav a {
+                margin: 0 12px;
+                font-size: 14px;
+            }
+            .video-grid {
+                grid-template-columns: 1fr;
+                padding: 20px;
+            }
+            .page-title h1 {
+                font-size: 28px;
+            }
+            .back-link {
+                margin: 15px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <header>
+        <div class="logo">🎬 Аня</div>
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="reels.html">Reels</a>
+            <a href="index.html#about">Обо мне</a>
+            <a href="index.html#services">Услуги</a>
+            <a href="index.html#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <!-- ЗАГОЛОВОК -->
+    <div class="page-title">
+        <h1>📱 Мои Reels</h1>
+        <p>Короткие вертикальные видео для Instagram и TikTok</p>
+    </div>
+
+    <!-- ВИДЕО-СЕТКА -->
+    <div class="video-grid">
+
+        <!-- ВИДЕО 1 -->
+        <div class="video-item">
+            <video controls preload="metadata">
+                <source src="videos/reel1.mp4" type="video/mp4" />
+                Твой браузер не поддерживает видео.
+            </video>
+            <div class="video-info">
+                <h3>🎬 Название рилса 1</h3>
+                <p>Краткое описание видео. Например, "Монтаж для бренда X"</p>
+            </div>
+        </div>
+
+        <!-- ВИДЕО 2 -->
+        <div class="video-item">
+            <video controls preload="metadata">
+                <source src="videos/reel2.mp4" type="video/mp4" />
+                Твой браузер не поддерживает видео.
+            </video>
+            <div class="video-info">
+                <h3>🎬 Название рилса 2</h3>
+                <p>Краткое описание видео. Например, "Instagram Reel для Y"</p>
+            </div>
+        </div>
+
+        <!-- ВИДЕО 3 -->
+        <div class="video-item">
+            <video controls preload="metadata">
+                <source src="videos/reel3.mp4" type="video/mp4" />
+                Твой браузер не поддерживает видео.
+            </video>
+            <div class="video-info">
+                <h3>🎬 Название рилса 3</h3>
+                <p>Краткое описание видео. Например, "TikTok для Z"</p>
+            </div>
+        </div>
+
+        <!-- ВИДЕО 4 -->
+        <div class="video-item">
+            <video controls preload="metadata">
+                <source src="videos/reel4.mp4" type="video/mp4" />
+                Твой браузер не поддерживает видео.
+            </video>
+            <div class="video-info">
+                <h3>🎬 Название рилса 4</h3>
+                <p>Краткое описание видео.</p>
+            </div>
+        </div>
+
+        <!-- Добавь столько видео, сколько хочешь! -->
+
+    </div>
+
+    <!-- ССЫЛКА НАЗАД -->
+    <a href="index.html" class="back-link">← На главную</a>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <p>© 2026 Аня. Сделано с ❤️</p>
+    </footer>
+
+</body>
+</html>
